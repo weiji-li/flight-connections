@@ -1,0 +1,5 @@
+node_modules/
+dist/
+.env.local
+public/data/airports.json
+.DS_Store
